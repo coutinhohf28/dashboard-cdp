@@ -11,7 +11,7 @@ import psycopg2
 
 CONTAS = {
     "alice":    {"nome": "Alice Karine",    "setor": "MARKETING DIGITAL", "perfil": "operacional"},
-    "daniel":   {"nome": "Daniel",          "setor": "MARKETING DIGITAL", "perfil": "operacional"},
+    "vitor":    {"nome": "Vítor",           "setor": "MARKETING DIGITAL", "perfil": "operacional"},
     "imprensa": {"nome": "Michelle Phiffer","setor": "IMPRENSA",          "perfil": "operacional"},
     "projetos": {"nome": "Viviane Moura",   "setor": "PROJETOS",          "perfil": "operacional"},
     "fernanda": {"nome": "Fernanda Barbosa",  "setor": "APRENDIZ",          "perfil": "operacional"},
