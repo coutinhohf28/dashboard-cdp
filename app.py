@@ -234,7 +234,9 @@ if not st.session_state.autenticado:
         st.markdown('<div class="login-divider"></div>', unsafe_allow_html=True)
 
         with st.form("login"):
-            user_login = st.text_input("Usuário", placeholder="seu usuário", label_visibility="collapsed").lower()
+            user_login = st.text_input("Usuário", placeholder="seu usuário", label_visibility="collapsed").strip().lower()
+            if user_login == "vítor":
+                user_login = "vitor"
             pass_login = st.text_input("Senha",   placeholder="sua senha",   label_visibility="collapsed", type="password")
             st.markdown("<br>", unsafe_allow_html=True)
             if st.form_submit_button("ENTRAR", use_container_width=True, type="primary"):
